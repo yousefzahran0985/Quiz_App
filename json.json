@@ -1,0 +1,22 @@
+[
+  {"question": "What is the capital of France?", "a": "Berlin", "b": "Paris", "c": "Madrid", "d": "Rome", "correct": "b"},
+  {"question": "What is the capital of Italy?", "a": "Rome", "b": "Venice", "c": "Naples", "d": "Milan", "correct": "a"},
+  {"question": "Which word is an animal?", "a": "Apple", "b": "Cat", "c": "Table", "d": "Chair", "correct": "b"},
+  {"question": "What is the capital of Spain?", "a": "Barcelona", "b": "Lisbon", "c": "Madrid", "d": "Seville", "correct": "c"},
+  {"question": "Opposite of 'Big' is...", "a": "Small", "b": "Tall", "c": "Heavy", "d": "Long", "correct": "a"},
+  {"question": "What is the capital of Egypt?", "a": "Cairo", "b": "Alexandria", "c": "Giza", "d": "Luxor", "correct": "a"},
+  {"question": "Which color is the sky on a clear day?", "a": "Green", "b": "Blue", "c": "Red", "d": "Yellow", "correct": "b"},
+  {"question": "Capital of the United Kingdom?", "a": "London", "b": "Liverpool", "c": "Manchester", "d": "Bristol", "correct": "a"},
+  {"question": "What is 5 + 5?", "a": "8", "b": "10", "c": "12", "d": "15", "correct": "b"},
+  {"question": "Capital of Japan?", "a": "Seoul", "b": "Beijing", "c": "Tokyo", "d": "Kyoto", "correct": "c"},
+  {"question": "Which is a fruit?", "a": "Carrot", "b": "Banana", "c": "Potato", "d": "Onion", "correct": "b"},
+  {"question": "Capital of Germany?", "a": "Berlin", "b": "Munich", "c": "Hamburg", "d": "Frankfurt", "correct": "a"},
+  {"question": "The word 'Sun' means...", "a": "Moon", "b": "Star", "c": "Sun", "d": "Cloud", "correct": "c"},
+  {"question": "Capital of Saudi Arabia?", "a": "Jeddah", "b": "Riyadh", "c": "Dammam", "d": "Mecca", "correct": "b"},
+  {"question": "Which one is a verb?", "a": "Run", "b": "Book", "c": "Happy", "d": "Fast", "correct": "a"},
+  {"question": "Capital of USA?", "a": "New York", "b": "Washington D.C.", "c": "Chicago", "d": "Miami", "correct": "b"},
+  {"question": "A person who teaches is a...", "a": "Doctor", "b": "Teacher", "c": "Pilot", "d": "Baker", "correct": "b"},
+  {"question": "Capital of Russia?", "a": "Moscow", "b": "Kyiv", "c": "Saint Petersburg", "d": "Astana", "correct": "a"},
+  {"question": "What is the capital of UAE?", "a": "Dubai", "b": "Abu Dhabi", "c": "Sharjah", "d": "Ajman", "correct": "b"},
+  {"question": "Which is the first letter of the alphabet?", "a": "B", "b": "C", "c": "A", "d": "D", "correct": "c"}
+]

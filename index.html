@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body data-theme="">
+    <div class="theme-switch-wrapper">
+        <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round"></div>
+        </label>
+        <em>Light Mode</em>
+    </div>
+    <div id="overlay"></div>
+    <div id="resultBox">
+        <h2>Quiz Result</h2>
+        <p id="scoreText">You scored 0 out of 20</p>
+        <p id="percentageText">0%</p>
+        <button id="closeResult">Return</button>
+    </div>
+    <div id="shouldBox">
+        <p id="showP">You should answer all questions.</p>
+        <button id="cancel">Cancel</button>
+    </div>
+    <div class="quiz-container" id="quiz">
+        <div id="lineQuestion">
+            <ul>
+                <li id="q1"></li>
+                <li id="q2"></li>
+                <li id="q3"></li>
+                <li id="q4"></li>
+                <li id="q5"></li>
+                <li id="q6"></li>
+                <li id="q7"></li>
+                <li id="q8"></li>
+                <li id="q9"></li>
+                <li id="q10"></li>
+                <li id="q11"></li>
+                <li id="q12"></li>
+                <li id="q13"></li>
+                <li id="q14"></li>
+                <li id="q15"></li>
+                <li id="q16"></li>
+                <li id="q17"></li>
+                <li id="q18"></li>
+                <li id="q19"></li>
+                <li id="q20"></li>
+            </ul>
+        </div>
+        <div class="quiz-info">
+            <div class="icons">
+                <span id="fa-check">0<i class="fa-solid fa-check"></i></span>
+                <span id="fa-xmark">0<i class="fa-solid fa-xmark"></i></span>
+            </div>
+            <span id="questionNumber">Question Answered 0/20</span>
+        </div>
+        <div class="quiz-header">
+            <h2 id="question">Loading Question...</h2>
+            <ul id="optionsList">
+                <li>
+                    <input type="radio" name="answer" id="a" class="answer">
+                    <label for="a" id="a_text">Option A</label>
+                </li>
+                <li>
+                    <input type="radio" name="answer" id="b" class="answer">
+                    <label for="b" id="b_text">Option B</label>
+                </li>
+                <li>
+                    <input type="radio" name="answer" id="c" class="answer">
+                    <label for="c" id="c_text">Option C</label>
+                </li>
+                <li>
+                    <input type="radio" name="answer" id="d" class="answer">
+                    <label for="d" id="d_text">Option D</label>
+                </li>
+            </ul>
+        </div>
+        <div class="nav-buttons">
+            <button id="prev" disabled><i class="fa-solid fa-arrow-left"></i> Previous</button>
+            <button id="next">Next <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <script src="script1.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+[
+  {"question":"What is the capital of France?","a":"Berlin","b":"Paris","c":"Madrid","d":"Rome","correct":"b","choice":""},
+  {"question":"What is the capital of Italy?","a":"Rome","b":"Venice","c":"Naples","d":"Milan","correct":"a","choice":""},
+  {"question":"Which word is an animal?","a":"Apple","b":"Cat","c":"Table","d":"Chair","correct":"b","choice":""},
+  {"question":"What is the capital of Spain?","a":"Barcelona","b":"Lisbon","c":"Madrid","d":"Seville","correct":"c","choice":""},
+  {"question":"Opposite of 'Big' is...","a":"Small","b":"Tall","c":"Heavy","d":"Long","correct":"a","choice":""},
+
+  {"question":"What is the capital of Germany?","a":"Munich","b":"Hamburg","c":"Berlin","d":"Frankfurt","correct":"c","choice":""},
+  {"question":"What color is the sky?","a":"Green","b":"Blue","c":"Red","d":"Yellow","correct":"b","choice":""},
+  {"question":"Which one is a fruit?","a":"Carrot","b":"Potato","c":"Apple","d":"Onion","correct":"c","choice":""},
+  {"question":"2 + 2 = ?","a":"3","b":"4","c":"5","d":"6","correct":"b","choice":""},
+  {"question":"What is the capital of Egypt?","a":"Alexandria","b":"Giza","c":"Cairo","d":"Luxor","correct":"c","choice":""},
+
+  {"question":"Which one can fly?","a":"Dog","b":"Cat","c":"Bird","d":"Cow","correct":"c","choice":""},
+  {"question":"Opposite of 'Hot' is...","a":"Warm","b":"Cold","c":"Dry","d":"Fast","correct":"b","choice":""},
+  {"question":"Which is a programming language?","a":"HTML","b":"CSS","c":"Python","d":"Photoshop","correct":"c","choice":""},
+  {"question":"What is the capital of England?","a":"Manchester","b":"Liverpool","c":"London","d":"Oxford","correct":"c","choice":""},
+  {"question":"Which one is a vehicle?","a":"Chair","b":"Car","c":"House","d":"Tree","correct":"b","choice":""},
+
+  {"question":"What comes after Monday?","a":"Sunday","b":"Tuesday","c":"Friday","d":"Saturday","correct":"b","choice":""},
+  {"question":"Which is the largest planet?","a":"Earth","b":"Mars","c":"Jupiter","d":"Venus","correct":"c","choice":""},
+  {"question":"Water freezes at ___ °C","a":"0","b":"50","c":"100","d":"-10","correct":"a","choice":""},
+  {"question":"Which one is a country?","a":"Africa","b":"Paris","c":"Nile","d":"Italy","correct":"d","choice":""},
+  {"question":"Opposite of 'Fast' is...","a":"Quick","b":"Slow","c":"Strong","d":"Short","correct":"b","choice":""}
+]
